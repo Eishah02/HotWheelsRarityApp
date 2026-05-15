@@ -13,7 +13,7 @@
         android:orientation="vertical"
         android:paddingBottom="40dp">
 
-        <!-- Full-width header banner with overlapping cars and logo -->
+        <!-- header with logo and the two cars -->
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="200dp">
@@ -42,7 +42,6 @@
 
         </FrameLayout>
 
-        <!-- Title -->
         <TextView
             android:id="@+id/textView2"
             android:layout_width="wrap_content"
@@ -59,7 +58,7 @@
             android:textSize="32sp"
             android:textStyle="bold" />
 
-        <!-- CAR FEATURES label -->
+        <!-- car features section -->
         <TextView
             android:id="@+id/textView3"
             android:layout_width="wrap_content"
@@ -76,7 +75,6 @@
             android:textSize="22sp"
             android:textStyle="bold" />
 
-        <!-- Spectraflame Paint card -->
         <androidx.cardview.widget.CardView
             android:id="@+id/cardPaint"
             android:layout_width="380dp"
@@ -133,7 +131,7 @@
 
         </androidx.cardview.widget.CardView>
 
-        <!-- Real Rubber Tires card -->
+        <!-- tires card -->
         <androidx.cardview.widget.CardView
             android:id="@+id/cardTires"
             android:layout_width="380dp"
@@ -190,7 +188,6 @@
 
         </androidx.cardview.widget.CardView>
 
-        <!-- Metal Base card -->
         <androidx.cardview.widget.CardView
             android:id="@+id/cardBase"
             android:layout_width="380dp"
@@ -247,7 +244,7 @@
 
         </androidx.cardview.widget.CardView>
 
-        <!-- CONDITION label -->
+        <!-- condition part -->
         <TextView
             android:id="@+id/textView5"
             android:layout_width="wrap_content"
@@ -264,7 +261,6 @@
             android:textSize="22sp"
             android:textStyle="bold" />
 
-        <!-- Factory Sealed card -->
         <androidx.cardview.widget.CardView
             android:id="@+id/cardSeal"
             android:layout_width="380dp"
@@ -311,7 +307,6 @@
 
         </androidx.cardview.widget.CardView>
 
-        <!-- Check button -->
         <Button
             android:id="@+id/button_check"
             android:layout_width="320dp"
@@ -323,5 +318,7 @@
             android:textColor="#FFEB3B"
             android:textSize="22sp"
             android:textStyle="bold" />
+
     </LinearLayout>
+
 </ScrollView>

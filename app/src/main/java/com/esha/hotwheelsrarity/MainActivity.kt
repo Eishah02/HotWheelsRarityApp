@@ -14,16 +14,17 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 
-        // Linking the switches and button from the design
+        // linking the switches and button
         val paintSwitch = findViewById<Switch>(R.id.switch_paint)
         val tiresSwitch = findViewById<Switch>(R.id.switch_tires)
         val checkButton = findViewById<Button>(R.id.button_check)
 
-        // What happens when you click the "CHECK CAR RARITY" button
         checkButton.setOnClickListener {
+            // both switched on = super treasure hunt
             if (paintSwitch.isChecked && tiresSwitch.isChecked) {
                 Toast.makeText(this, "SUPER TREASURE HUNT FOUND", Toast.LENGTH_SHORT).show()
             } else if (paintSwitch.isChecked) {
+                // only paint means its still a treasure hunt
                 Toast.makeText(this, "TREASURE HUNT FOUND", Toast.LENGTH_SHORT).show()
             } else {
                 Toast.makeText(this, "Normal Mainline Car", Toast.LENGTH_SHORT).show()
